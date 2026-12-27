@@ -1,0 +1,18 @@
+# Versi lama dan referensi pribadi
+/Kost-Yayuk/
+/*.jpg
+/*.mp4
+/Kost-Yayuk-Detail/Perbandingan.jpg
+
+# Lingkungan kerja lokal
+/.agents/
+/.venv/
+__pycache__/
+Thumbs.db
+.DS_Store
+
+# Cadangan Blender, cache simulasi, dan render uji
+*.blend[0-9]*
+*.blend@
+blendcache_*/
+/Kost-Yayuk-Detail/Renders/Preview-*
