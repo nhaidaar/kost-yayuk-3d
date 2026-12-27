@@ -2,7 +2,7 @@
 /Kost-Yayuk/
 /*.jpg
 /*.mp4
-/Kost-Yayuk-Detail/Perbandingan.jpg
+!/Tur.mp4
 
 # Lingkungan kerja lokal
 /.agents/
@@ -15,4 +15,4 @@ Thumbs.db
 *.blend[0-9]*
 *.blend@
 blendcache_*/
-/Kost-Yayuk-Detail/Renders/Preview-*
+/Renders/Preview-*

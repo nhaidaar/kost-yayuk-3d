@@ -2,16 +2,16 @@
 
 Rekonstruksi rumah kos dua lantai di Malang berdasarkan denah berukuran meter dan video *time-lapse*. Jelajahi koridor, lihat tata letak 18 kamar, atau buka model di Blender untuk mengubah bangunan dan perabotnya.
 
-[**Unduh proyek (ZIP)**](https://github.com/nhaidaar/yayuk-3d/archive/refs/heads/main.zip) · [**Lihat denah kedua lantai**](Kost-Yayuk-Detail/Denah.png) · [**Buka catatan model**](Kost-Yayuk-Detail/Model-notes.md)
+[**Unduh proyek (ZIP)**](https://github.com/nhaidaar/kost-yayuk-3d/archive/refs/heads/main.zip) · [**Lihat denah kedua lantai**](Denah.png) · [**Buka catatan model**](Model-notes.md)
 
 <p>
-  <a href="Kost-Yayuk-Detail/Renders/Bangunan.png"><img src="Kost-Yayuk-Detail/Renders/Bangunan.png" width="49%" alt="Tampak bangunan dari depan, dengan atap genteng dan blok dua lantai di belakang"></a>
-  <a href="Kost-Yayuk-Detail/Renders/Kamar-C.png"><img src="Kost-Yayuk-Detail/Renders/Kamar-C.png" width="49%" alt="Ilustrasi kamar C dengan tempat tidur, lemari, dan jendela"></a>
+  <a href="Renders/Bangunan.png"><img src="Renders/Bangunan.png" width="49%" alt="Tampak bangunan dari depan, dengan atap genteng dan blok dua lantai di belakang"></a>
+  <a href="Renders/Kamar-C.png"><img src="Renders/Kamar-C.png" width="49%" alt="Ilustrasi kamar C dengan tempat tidur, lemari, dan jendela"></a>
 </p>
 
 ## Mulai tanpa Blender
 
-Ekstrak ZIP, lalu masuk ke folder [`Kost-Yayuk-Detail`](Kost-Yayuk-Detail/). Buka berkas HTML dari komputer dengan peramban. Galeri dan tur 360° bisa digunakan tanpa server atau koneksi internet.
+Ekstrak ZIP, lalu buka `POV.html` atau `Lihat.html` di peramban. Keduanya berada di folder yang sama dengan `README.md` dan bisa digunakan tanpa server atau koneksi internet.
 
 | Ingin melakukan apa? | Berkas yang dibuka | Cara menggunakan |
 | --- | --- | --- |
@@ -21,11 +21,11 @@ Ekstrak ZIP, lalu masuk ke folder [`Kost-Yayuk-Detail`](Kost-Yayuk-Detail/). Buk
 
 **Coba rute ini.** Dari koridor depan, pilih **Selasar → Jemuran → Koridor belakang → Tempat cuci**. Putar pandangan ke tangga, lalu pilih **Naik ke lantai 2**. Dari sana, buka **Pilih lokasi** dan pilih **Kamar 10**.
 
-Tur 360° mencakup enam area bersama dan kamar A, C, 1, serta 10. Galeri mencakup seluruh kamar dan 15 sudut bangunan. Pertahankan folder [`Renders/`](Kost-Yayuk-Detail/Renders/) di samping `Lihat.html` agar semua gambar tampil.
+Tur 360° mencakup enam area bersama dan kamar A, C, 1, serta 10. Galeri mencakup seluruh kamar dan 15 sudut bangunan. Pertahankan folder [`Renders/`](Renders/) di samping `Lihat.html` agar semua gambar tampil.
 
 ## Menjelajah dan menyunting di Blender
 
-Berkas utama proyek adalah [`Kost-Yayuk-Detail.blend`](Kost-Yayuk-Detail/Kost-Yayuk-Detail.blend). Model sudah diuji di Blender 5.3.1 dan bisa dibuka tanpa memasang add-on. Aktifkan **Load UI** saat membuka berkas agar susunan tab ikut dimuat.
+Berkas utama proyek adalah [`Kost-Yayuk-Detail.blend`](Kost-Yayuk-Detail.blend). Model sudah diuji di Blender 5.3.1 dan bisa dibuka tanpa memasang add-on. Aktifkan **Load UI** saat membuka berkas agar susunan tab ikut dimuat.
 
 | Tab | Fungsi |
 | --- | --- |
@@ -39,7 +39,7 @@ Untuk berjalan sendiri, buka **Jalan**, arahkan kursor ke tampilan 3D, tekan **F
 
 - Gerakkan tetikus untuk menoleh. Gunakan **W A S D** untuk bergerak, **E** untuk naik, dan **Q** untuk turun.
 - Klik kiri untuk menetapkan posisi atau tekan **Esc** untuk kembali ke titik awal.
-- Mode ini memungkinkan kamera menembus dinding. Untuk langsung melihat isi kamar, gunakan [indeks kamera kamar](Kost-Yayuk-Detail/Model-notes.md#bedroom-index).
+- Mode ini memungkinkan kamera menembus dinding. Untuk langsung melihat isi kamar, gunakan [indeks kamera kamar](Model-notes.md#bedroom-index).
 
 Gambar galeri dan panorama dirender dengan Cycles. Video menggunakan tampilan solid Blender agar rute dan arah kamera mudah diikuti.
 
@@ -63,7 +63,7 @@ Video sumber tidak memperlihatkan interior kamar tidur. Susunan perabot, kamar m
 
 Gunakan berkas Blender utama untuk perubahan geometri. Saat mengusulkan koreksi, sebutkan lantai, nama ruang atau objek, dasar perubahan, dan sertakan tampilan sebelum serta sesudah bila memungkinkan. Perbarui gambar yang terdampak dan uji kembali tautan di galeri.
 
-Lihat [catatan teknis](Kost-Yayuk-Detail/Model-notes.md) untuk metode rekonstruksi dan [daftar objek](Kost-Yayuk-Detail/Object-register.md) untuk membedakan hasil pengukuran dari video, estimasi, dan interpretasi. Proses pemodelan dibantu oleh [blender-anything](https://github.com/TiElixir/blender-anything).
+Lihat [catatan teknis](Model-notes.md) untuk metode rekonstruksi dan [daftar objek](Object-register.md) untuk membedakan hasil pengukuran dari video, estimasi, dan interpretasi. Proses pemodelan dibantu oleh [blender-anything](https://github.com/TiElixir/blender-anything).
 
 Denah sumber, rekaman asli, dan lembar perbandingan yang memuat cuplikan video disimpan di luar repo. Hindari menyertakan kontak pribadi, alamat lengkap, atau gambar penghuni dalam kontribusi.
 
